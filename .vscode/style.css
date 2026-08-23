@@ -1,0 +1,171 @@
+
+body {
+  margin: 0;
+  padding: 0;
+  background: #ffffff;
+  color: #333;
+  border: 1px solid red;
+}
+
+header {
+  text-align: center;
+  background: #dbdfd7;
+  padding: 2rem;
+}
+
+#título {
+font-family: "Playfair Display SC", serif;
+font-weight: 400;
+font-style: normal;
+font-size: 35px;
+margin: 0 24;
+color: #556B2F; 
+}
+
+#data {
+  font-family: "Libre Baskerville", Georgia, serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 25px;
+  Color: #C0A060; 
+}
+
+/*links clicáveis*/
+nav ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  text-decoration: none;
+  background: #dbdfd7;
+  padding: 1rem;
+ font-weight: 400;
+ font-style: normal;
+ 
+}
+
+nav ul li {
+  margin: 0 1rem;
+  text-decoration: none;
+}
+
+
+nav ul li a {
+  display:flex;
+  color: #C0A060;
+  font-weight: bold;
+  text-decoration: none;
+  font-family: "Libre Baskerville", Georgia, serif;
+  font-size: 20px; 
+  
+}
+
+section {
+  padding: 2rem;
+  text-align: center;
+}
+
+#contador {
+  font-family: "Libre Baskerville", Georgia, serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 20px;
+  Color: #333333;
+}
+
+.galeria {
+  display: flex;
+  gap: 20px;
+  transition: transform 0.4s ease;
+}
+
+.galeria-carrossel {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.galeria-janela {
+  overflow: hidden;
+  flex: 1;
+}
+
+.galeria img {
+  flex: 0 0 72%;
+  width: 72%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+}
+
+.galeria-botao {
+  flex: 0 0 42px;
+  width: 42px;
+  height: 42px;
+  padding: 0;
+  margin: 0;
+  font-size: 1.4rem;
+  line-height: 1;
+  border: none;
+  border-radius: 50%;
+  transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.galeria-botao:hover,
+.galeria-botao:focus-visible {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+  transform: translateY(-2px);
+}
+
+@media (max-width: 700px) {
+  .galeria-carrossel {
+    gap: 0.5rem;
+  }
+
+  .galeria img {
+    flex-basis: 86%;
+    width: 86%;
+    aspect-ratio: 4 / 3;
+  }
+
+  .galeria-botao {
+    flex-basis: 36px;
+    width: 36px;
+    height: 36px;
+  }
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border: 1px solid rgb(255, 0, 106)
+}
+
+form input, form button {
+  margin: 0.5rem;
+  padding: 0.5rem;
+  width: 250px;
+}
+
+button {
+  background: #a9b4a2;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+  border: 1px solid rgb(204, 0, 255)
+}
+
+button:hover {
+  background: #a9b4a2;
+}
+
+footer {
+  text-align: center;
+  background: #dbdfd7;
+  padding: 1rem;
+  margin-top: 2rem;
+}
