@@ -11,23 +11,21 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header>
-    <div id= "título">
-    <h1 >Yasmin 
-        & 
-        Erick</h1>
-    </div>
-<div id= "data">
-    <p> 27 de Fevereiro de 2027</p>
+  <section class="hero">
+  <img src="./assets/13.mãos dadas.jpg" alt="Yasmin e Erick" class="hero-image">
+  <div class="hero-text">
+    <h1>Yasmin & Erick</h1>
+    <p>27 de Fevereiro de 2027 - 16 horas</p>
   </div>
-  </header>
+</section>
+
 
   <div id=" links">
   <nav>
     <ul>
       <li><a href="#historia">Nossa História</a></li>
       <li><a href="#evento">Informações</a></li>
-      <li><a href="#rsvp">Confirmação</a></li>
+      <li><a href="https://forms.gle/efQ1682udpJeVmaf7" target="_blank">Confirmação</a></li>
       <li><a href="#presentes">Presentes</a></li>
       <li><a href="#galeria">Galeria</a></li>
     </ul>
@@ -35,31 +33,102 @@
   </div>
 
   <section id="contador">
-    <h2>Contagem regressiva para o grande dia</h2>
-    <p id="timer"></p>
+    <h2>Até o grande dia!</h2>
   </section>
-
+  <section id="cronometro">
+    <div class="countdown-wrapper">
+      <img src="./assets/guirlanda.jpg" alt="Flores decorativas" class="flowers">
+      <div class="countdown">
+        <div class="time-box">
+          <span class="number" id="days">187</span>
+          <span class="label">Dias</span>
+        </div>
+        <div class="time-box">
+          <span class="number" id="hours">12</span>
+          <span class="label">Horas</span>
+        </div>
+        <div class="time-box">
+          <span class="number" id="minutes">45</span>
+          <span class="label">Minutos</span>
+        </div>
+        <div class="time-box">
+          <span class="number" id="seconds">08</span>
+          <span class="label">Segundos</span>
+        </div>
+      </div>
+    </div>
+  </section>
   <section id="historia">
     <h2>Nossa História</h2>
-    <p>Acreditamos que o casamento não é apenas a união de duas pessoas, mas a aliaça estabelecida diante de Deus. Antes de sermos marido e mulher, escolhemos ser discipulos de Cristo e permitir que Ele seja o fundamento da nossa casa. Nosso desejo é construir uma família que reflita o amor de Deus, onde a graça seja maior que os erros, o perdão esteja sempre presente e a Palavra do Senhor seja a direção de cada decisão. Sabemos que uma casa edificada sobre Cristo é permanece fime, mesmo diante das dificudades. Oramos para que o Espirito Santo habite em nosso lar, conduzindo nossos passos, fortalecendo nossa comunhão e nos ensinando a amar um ao outro da mesma forma que Cristo amou a Sua Igreja. Que nossa família seja um lugar de paz, acolhimento, serviço e testemunho do Evangelho. Mais do que celebrar um casamento, queremos iniciar um legado de fé. Que tudo o que construimos glorifique ao Senhor e que nossa união seja, todos os dias, uma demonstração de que Deus continua escrevendo lindas histórias de amor.</p> 
-           <p>🕒 Horário: 16h</p>
-    <p><a href="https://maps.google.com" target="_blank">Ver no mapa</a></p>
   </section>
 
-  <section id="rsvp">
-    <h2>Confirme sua presença</h2>
-    <form>
-      <label for="nome">Nome:</label>
-      <input type="text" id="nome" required>
-      <label for="email">Email:</label>
-      <input type="email" id="email" required>
-      <button type="submit">Confirmar</button>
-    </form>
+    <section id="texto-história">
+    <p>Acreditamos que o casamento não é apenas a união de duas pessoas, mas a aliaça estabelecida diante de Deus. Antes de sermos marido e mulher, escolhemos ser discipulos de Cristo e permitir que Ele seja o fundamento da nossa casa. Nosso desejo é construir uma família que reflita o amor de Deus, onde a graça seja maior que os erros, o perdão esteja sempre presente e a Palavra do Senhor seja a direção de cada decisão. Sabemos que uma casa edificada sobre Cristo é permanece fime, mesmo diante das dificudades. Oramos para que o Espirito Santo habite em nosso lar, conduzindo nossos passos, fortalecendo nossa comunhão e nos ensinando a amar um ao outro da mesma forma que Cristo amou a Sua Igreja. Que nossa família seja um lugar de paz, acolhimento, serviço e testemunho do Evangelho. Mais do que celebrar um casamento, queremos iniciar um legado de fé. Que tudo o que construimos glorifique ao Senhor e que nossa união seja, todos os dias, uma demonstração de que Deus continua escrevendo lindas histórias de amor.</p> 
+
+    <div class="mapa-container">
+      <iframe
+        src="https://www.google.com/maps?q=R.%20da%20Carambola,%2061,%20Balne%C3%A1rio%20de%20Carapebus,%20Serra%20-%20ES&output=embed"
+        title="Localização do evento"
+        loading="lazy"
+        allowfullscreen>
+      </iframe>
+    </div>
+    </section>
+
+    <section id="evento">
+    <p><a href="https://www.google.com/maps?ll=-20.218978,-40.216186&z=16&t=m&hl=pt-BR&gl=US&mapclient=embed&q=R.+da+Carambola,+61+-+Balne%C3%A1rio+de+Carapebus+Serra+-+ES+29164-856" target="_blank" rel="noopener noreferrer"></a></p>
+    <p>Gostaríamos muito de contar com a presença de todos vocês no momento em que nossa união será abençoada diante de Deus como também a nossa comemoração! A cerimônia será rápida e tentaremos ser extremamente pontuais. Contamos com vocês! Dia 27 de fevereiro de 2027, às 16h. R. da Carambola, 61 - Balneário de Carapebus, Serra - ES, 29164-856
+
+</p>
   </section>
 
   <section id="presentes">
     <h2>Lista de Presentes</h2>
-    <p>Confira nossa <a href="link aqui" target="_blank">Lista de Presentes</a>.</p>
+    <p class="presentes-intro">Escolha um presente para fazer parte do nosso novo lar.</p>
+    <div class="lista-presentes">
+      <article class="presente-card">
+        <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=700&q=80" alt="Sala de estar com poltrona e mesa">
+        <div class="presente-conteudo">
+          <h3>Poltrona para a sala</h3>
+          <a class="presente-link" href="https://www.amazon.com.br/s?k=poltrona+para+sala" target="_blank" rel="noopener noreferrer">Comprar presente <span aria-hidden="true">&#8599;</span></a>
+        </div>
+      </article>
+      <article class="presente-card">
+        <img src="https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=700&q=80" alt="Cozinha com utensílios">
+        <div class="presente-conteudo">
+          <h3>Jogo de panelas</h3>
+          <a class="presente-link" href="https://www.amazon.com.br/s?k=jogo+de+panelas" target="_blank" rel="noopener noreferrer">Comprar presente <span aria-hidden="true">&#8599;</span></a>
+        </div>
+      </article>
+      <article class="presente-card">
+        <img src="https://images.unsplash.com/photo-1584346133934-a3afd2a33c4c?auto=format&fit=crop&w=700&q=80" alt="Cama arrumada com roupa de cama">
+        <div class="presente-conteudo">
+          <h3>Jogo de cama</h3>
+          <a class="presente-link" href="https://www.amazon.com.br/s?k=jogo+de+cama+casal" target="_blank" rel="noopener noreferrer">Comprar presente <span aria-hidden="true">&#8599;</span></a>
+        </div>
+      </article>
+      <article class="presente-card">
+        <img src="https://images.unsplash.com/photo-1558317374-067fb5f30001?auto=format&fit=crop&w=700&q=80" alt="Toalhas brancas dobradas">
+        <div class="presente-conteudo">
+          <h3>Kit de toalhas</h3>
+          <a class="presente-link" href="https://www.amazon.com.br/s?k=kit+toalhas+banho" target="_blank" rel="noopener noreferrer">Comprar presente <span aria-hidden="true">&#8599;</span></a>
+        </div>
+      </article>
+      <article class="presente-card">
+        <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=700&q=80" alt="Cafeteira preparando café">
+        <div class="presente-conteudo">
+          <h3>Cafeteira</h3>
+          <a class="presente-link" href="https://www.amazon.com.br/s?k=cafeteira" target="_blank" rel="noopener noreferrer">Comprar presente <span aria-hidden="true">&#8599;</span></a>
+        </div>
+      </article>
+      <article class="presente-card">
+        <img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=700&q=80" alt="Mesa de cozinha com utensílios">
+        <div class="presente-conteudo">
+          <h3>Kit de utensílios</h3>
+          <a class="presente-link" href="https://www.amazon.com.br/s?k=kit+utensilios+cozinha" target="_blank" rel="noopener noreferrer">Comprar presente <span aria-hidden="true">&#8599;</span></a>
+        </div>
+      </article>
+    </div>
   </section>
 
   <section id="galeria">
@@ -68,12 +137,32 @@
       <button class="galeria-botao anterior" type="button" aria-label="Ver foto anterior">&#10094;</button>
       <div class="galeria-janela">
         <div class="galeria">
-          <img src="./assets/beijinho.jpg" alt="Yasmin e Erick trocando um beijo">
-          <img src="./assets/mãos dadas.jpg" alt="Yasmin e Erick de mãos dadas">
-          <img src="./assets/segredinho.jpg" alt="Yasmin e Erick compartilhando um segredo">
-          <img src="./assets/beijinho.jpg" alt="Yasmin e Erick celebrando o amor">
-          <img src="./assets/mãos dadas.jpg" alt="Mãos de Yasmin e Erick entrelaçadas">
-          <img src="./assets/segredinho.jpg" alt="Momento especial de Yasmin e Erick">
+          <img src="./assets/1.abraço.jpg" alt="Yasmin e Erick braçando-se">
+          <img src="./assets/2.andando_e_olhando.jpg" alt="Yasmin e Erick andando e se olhando">
+          <img src="./assets/3.andando_praia.jpg" alt="Yasmin e Erick andando na praia">
+          <img src="./assets/4.bate aqui.jpg" alt="Yasmin e Erick bate aqui">
+          <img src="./assets/5.beijinho.jpg" alt="Yasmin e Erick beijinho">
+          <img src="./assets/6.beijo_por_do_sol.jpg" alt="Momento especial de Yasmin e Erick">
+        <img src="./assets/7.confidência.jpg" alt="Momento especial de Yasmin e Erick">
+        <img src="./assets/8.cristo.jpg" alt="Momento especial de Yasmin e Erick">
+        <img src="./assets/9.ele_e_ela.jpg" alt="Momento especial de Yasmin e Erick">
+        <img src="./assets/10.eles_e_mar.jpg" alt="Momento especial de Yasmin e Erick">
+        <img src="./assets/11.empura.jpg" alt="Momento especial de Yasmin e Erick">
+        <img src="./assets/12.foto_dela.jpg" alt="Momento especial de Yasmin e Erick">
+        <img src="./assets/13.mãos dadas.jpg" alt="Momento especial de Yasmin e Erick">
+        <img src="./assets/14.mãos.jpg" alt="Momento especial de Yasmin e Erick">
+        <img src="./assets/15.nariz.jpg" alt="Momento especial de Yasmin e Erick">
+        <img src="./assets/16.olhada.jpg" alt="Momento especial de Yasmin e Erick">
+        <img src="./assets/17.plantas.jpg" alt="Momento especial de Yasmin e Erick">
+        <img src="./assets/18.proteção.jpg" alt="Momento especial de Yasmin e Erick">
+        <img src="./assets/19.risada_mãos.jpg" alt="Momento especial de Yasmin e Erick">
+        <img src="./assets/20.risada_mar.jpg" alt="Momento especial de Yasmin e Erick">
+        <img src="./assets/21.risadas.jpg" alt="Momento especial de Yasmin e Erick">
+        <img src="./assets/22.risadas_preto.jpg" alt="Momento especial de Yasmin e Erick">
+        <img src="./assets/23.rosto_dela.jpg" alt="Momento especial de Yasmin e Erick">
+        <img src="./assets/24.segredinho.jpg" alt="Momento especial de Yasmin e Erick">
+        <img src="./assets/25.testa.jpg" alt="Momento especial de Yasmin e Erick">
+    
         </div>
       </div>
       <button class="galeria-botao proxima" type="button" aria-label="Ver próxima foto">&#10095;</button>
@@ -82,7 +171,7 @@
 
   <section id="rodape">
   <footer>
-    <p>Com amor, Yasmin & Erick 💕</p>
+    <p>Com amor, por Yasmin & Erick 💕</p>
   </footer>
   </section>
 
